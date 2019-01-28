@@ -1,23 +1,95 @@
 Welcome to the com.castsoftware.uc.transactionvalidation wiki!
 
-**Extension to get the missing links in empty Transactions **
+Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
+The extension is published under GNU LGPL v3 open source license
 
-This will help us to generate the report for Transaction validation and missing links.
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#AIPcompatibility)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)  
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
+- [What results can you expect?](#expect)
+  
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RN)
 
-**In what situation should you install this extension?**
+## **Introduction**
 
- This extension should be used when you do the on-boarding.
+This extension has 2 queries which gathers important data related to transaction flows and this saves lot of time for AIAs who are investigating Transaction correctness.
+* Query 1 :  List Transactions reaching Data functions
+* Query 2 :  Missing link Help query
 
 
-**How does it connect/Operate?**
+<a name="situation"></a>
+##  In what situation should you install this extension?
+Query 1: During validation of transactions, you can use the data of this query to check if there is any missing link to Data Entities.
 
-This is a User Community Extension. Download the extension and install while creating schema,after analysis csvfile will be available in Execute tab in CMS.
+Query 2 : During validation of empty transactions, if you want to understand where the flows are ending currently you can use this output to validate the flow from that end point
 
-**CAST AIP compatibility**
 
-This extension is compatible with:
-CAST AIP 8.3.x and above
+<a name="AIPcompatibility"></a>
+## CAST AIP compatibility
 
-**Dependencies with other extensions**
+This extension is tested on 8.3.5
 
-This extension does not have any dependency on any other extension
+<a name="SupportedDBMS"></a>
+## Supported DBMS servers
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |   
+
+ 
+<a name="Configuration"></a>
+## Configuration instructions
+Extension should be downloaded and installed as per standard documentation mentioned here :
+https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
+
+<a name="Operation"></a>
+## Operation instructions
+**Source preparation and analysis configuration instructions**
+
+FP supported license key to be used
+
+Recommended to thoroughly validate DLMs to avoid unwanted links
+
+<a name="Analysis"></a>
+### Analysis processing
+The extension will generate an Excel report with data containing output of these 2 queries in 2 separate sheets
+
+
+<a name="Checks"></a>
+###  Checks to be performed upon analysis
+The output will be shown in "execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+
+<a name="expect"></a>
+## What results can you expect?
+Use of the Query 1  :  Using this query we can list all the transactions along with their data functions. We can utilize the data in 2 ways during investigation :
+   1. If some transaction is ending in data function and you were not expecting that , you can validate them.
+   2. If some transactions are not listed in this output , you can validate them.
+
+Use of the Query 2 : The query lists all the end points of the transactions (both data and Non data end points). We can utilize the data in 3 ways during investigation 
+   1. If some transaction is ending in a specific end point and you were not expecting that , you can validate
+   2. If some transactions are not listed in this output , you can validate them
+   3. If some transactions are ending in a specific layer (e.x, Data access layer) and it is not going to DB, you can validate the flow on enlighten to confirm if this is a missing link or source code or unsupported frame work
+
+<a name="KnownIssues"></a>
+## Known issues
+* none reported. Please report the issues to tooling team
+
+<a name="Limitations"></a>
+## Limitations and potential enhancements
+add any if known enhancement
+
+## Versions
+Version 1.0.0 Release Notes
+
+<a name="RN"></a>
+##  Release Notes
+First public version
