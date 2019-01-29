@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.uc.transactionvalidation wiki!
+Welcome to the com.castsoftware.uc.MissingLinkTransaction wiki!
 
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 The extension is published under GNU LGPL v3 open source license
