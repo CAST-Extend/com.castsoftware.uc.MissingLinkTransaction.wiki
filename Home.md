@@ -23,6 +23,7 @@ The extension is published under GNU LGPL v3 open source license
 This extension has 2 queries which gathers important data related to transaction flows and this saves lot of time for AIAs who are investigating Transaction correctness.
 * Query 1 :  List Transactions reaching Data functions
 * Query 2 :  Missing link Help query
+* Query 3 :  Coverage by Artifact Type
 
 
 <a name="situation"></a>
