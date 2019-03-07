@@ -13,7 +13,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-  
+- [Using Bat File](#Bat)  
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
@@ -79,7 +79,14 @@ Use of the Query 2 : The query lists all the end points of the transactions (bot
    1. If some transaction is ending in a specific end point and you were not expecting that , you can validate
    2. If some transactions are not listed in this output , you can validate them
    3. If some transactions are ending in a specific layer (e.x, Data access layer) and it is not going to DB, you can validate the flow on enlighten to confirm if this is a missing link or source code or unsupported frame work
-
+<a name="Bat"></a>
+## Using Bat File
+If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
+Points to check before using bat tool.
+1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "castsoftware.uc.MissingLinkTransaction".
+2. In this folder "onboarding.bat" file available. 
+3. Right click and open in notepad++.
+4. Provide the required details and then execute it.
 <a name="KnownIssues"></a>
 ## Known issues
 * none reported. Please report the issues to tooling team
@@ -89,7 +96,7 @@ Use of the Query 2 : The query lists all the end points of the transactions (bot
 add any if known enhancement
 
 ## Versions
-Version 1.0.0 Release Notes
+Version 1.0.2 Release Notes
 
 <a name="RN"></a>
 ##  Release Notes
