@@ -68,7 +68,7 @@ The extension will generate an Excel report with data containing output of these
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
@@ -102,4 +102,4 @@ Version 1.0.2 Added Bat tool file
 
 <a name="RN"></a>
 ##  Release Notes
-First public version
+Version 1.0.3 Updated Report name 
