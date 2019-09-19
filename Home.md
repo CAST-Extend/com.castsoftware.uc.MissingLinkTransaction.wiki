@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
 - [How to use Bat File](#Bat)  
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Bug Fix List](#Bug)
 - [Release Notes](#RN)
 - [Version](#VR)
 
@@ -99,7 +100,13 @@ add any if known enhancement
 <a name="VR"></a>
 ## Versions
 Version 1.0.2 Added Bat tool file 
+Version 1.0.3 Updated Report name 
+
+<a name="Bug"></a>
+# Bug Fix List
+1. Version 1.0.3 Updated Report name
+2. Query taking more time which executing the extension run time. We received updated query from R&D and modified ub extension also.(Version 1.0.4)
 
 <a name="RN"></a>
-##  Release Notes
-Version 1.0.3 Updated Report name 
+##  Release Notes 
+Version 1.0.4 Query Modified received from R&D
